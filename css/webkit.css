@@ -95,6 +95,44 @@ body.v6 .game_area_description h2.bb_tag {
     z-index: 5;
 }
 
+/*“褒贬不一”字样*/
+.ar-Pie428S4-.SWoSOCO6XrI- {
+    color: #ffe000 !important;
+}
+/*“所有语言评测”字样*/
+._3tTNLTWh51g- {
+    box-sizing: border-box;
+    color: #ffffff !important;
+    background: radial-gradient(63% 79% at 50% 100%, #ffffff40 0%, #b39abc40 100%) !important;
+    border-radius: 5px;
+    flex-direction: row;
+    align-items: center;
+    gap: 4px;
+    width: 100%;
+    padding: 6px 12px;
+    font-size: 13px;
+    display: flex;
+    box-shadow: 0 0 12px #00000040;
+}
+
+/*“总体评测”字样*/
+.o-0HuHqKuOA- .VxxhsJVwAVI- {
+    text-transform: uppercase;
+    color: #ffffff !important;
+    letter-spacing: 1px;
+    font-size: 11px;
+    line-height: 17px;
+}
+/*“（715 篇评测）”字样*/
+.o-0HuHqKuOA- .M3USwhkZRvk- {
+    color: #ffffff !important;
+}
+
+/*好友评测背景*/
+.lsFCe2D6yJo-._41-ZKo9YE20- ._4rFF1L9jPC8- {
+    background-color: #b082b30f !important;
+}
+
 /*评测发布日期*/
 ._36PINioDf9qx6L5QCpuW3l, ._2ifjfmA4V1OqEf39_KX1iV, ._1flaV2raNUjjfHa0TAffZY {
     color: #ffffff !important;
@@ -102,12 +140,29 @@ body.v6 .game_area_description h2.bb_tag {
     font-size: 10px;
     text-transform: uppercase;
 }
+.bgorXAs2e8Y-, .t2jY3BPODTY-, .A8-lQbiuq-E- {
+    color: #ffffff !important;
+    opacity: .6;
+    text-transform: uppercase;
+    font-size: 10px;
+}
 /*"147 人觉得这篇评测有价值"字体*/
 .hIgoBpQW6F1kNF7Bs7Gna ._37ICOYBDy-RisYkzNGWFDX {
     color: #ffffff !important;
     font-size: 12px;
     display: flex;
     flex-direction: row;
+}
+.kNt2mI9s0Wo- .FFdVb5PNBwQ- {
+    color: #ffffff !important;
+    opacity: .6;
+    font-size: 12px;
+}
+.TvKWPBJyGj4- .j8nIw0zXcJo- {
+    color: #ffffff !important;
+    flex-direction: row;
+    font-size: 12px;
+    display: flex;
 }
 /*评测内容中的字体*/
 ._7-m3PA_FStk99zsZUPYX- .uxZHwbCMxnLnMBo894hNi {
@@ -120,6 +175,17 @@ body.v6 .game_area_description h2.bb_tag {
     line-height: 17px;
     color: #ffffff !important;
 }
+.uCfEru-Rv30- .eNXwO1akYzc- {
+    overflow-wrap: break-word;
+    color: #ffffff !important;
+    width: 100%;
+    max-height: 225px;
+    font-size: 13px;
+    line-height: 17px;
+    position: relative;
+    overflow: hidden;
+}
+
 
 /*==========================================================================================*/
 /*⬇️创意工坊具体物品⬇️*/
