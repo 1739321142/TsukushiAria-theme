@@ -25,8 +25,8 @@
     text-indent: 0;
     text-transform: none;
     letter-spacing: 0;
-    color: #ff4ee4;
-    text-shadow: 0px 0px 4px rgb(255, 255, 255);
+    color: #ff4ee4 !important;
+    text-shadow: 0px 0px 4px rgb(255, 255, 255) !important;
     z-index: 0;
     opacity: 0;
     overflow: visible;
@@ -38,12 +38,12 @@
 
 /*account name*/
 ._1448SH49Bc8Zr5Bzzc5qkt {
-    color: #fffb00;
+    color: #fffb00 !important;
 }
 
 /*“Who's playing”字体*/
 ._27A5ub1QLLIMmgywKVMg4z ._29VQq5eE-j95L-SafIOc1T ._1Tsmp8q3Beodvix_OSedxk ._2OLQBEFErC3eaxHeD7--LU, ._27A5ub1QLLIMmgywKVMg4z ._29VQq5eE-j95L-SafIOc1T ._2AzA5jDyoM6tuEy24KKCVC ._2OLQBEFErC3eaxHeD7--LU, ._2AWTxE1bvCb0Zj6Q6hSfH4 ._29VQq5eE-j95L-SafIOc1T ._1Tsmp8q3Beodvix_OSedxk ._2OLQBEFErC3eaxHeD7--LU, ._2AWTxE1bvCb0Zj6Q6hSfH4 ._29VQq5eE-j95L-SafIOc1T ._2AzA5jDyoM6tuEy24KKCVC ._2OLQBEFErC3eaxHeD7--LU, ._2WgC4qvD7Pit-l7Xld_YpU ._29VQq5eE-j95L-SafIOc1T ._1Tsmp8q3Beodvix_OSedxk ._2OLQBEFErC3eaxHeD7--LU, ._2WgC4qvD7Pit-l7Xld_YpU ._29VQq5eE-j95L-SafIOc1T ._2AzA5jDyoM6tuEy24KKCVC ._2OLQBEFErC3eaxHeD7--LU {
-    color: #dcdedf00;
+    color: #dcdedf00 !important;
     text-align: center;
     font-size: 28px;
     font-weight: bold;

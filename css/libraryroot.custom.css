@@ -15,7 +15,7 @@
 	background-size: cover;
 } 
 
-/*头顶“steam”等字体*/
+/*头顶“steam”等字样*/
 ._2UyOBeiSdBayaFdRa39N2O {
     color: #ffffff;
     font-size: 12px;
@@ -106,11 +106,22 @@
 	background: linear-gradient(to right, rgba(41, 47, 59, 0.2) 40%, rgba(62, 78, 105, 0) 100%) !important;
 }/*游戏分组标签第一类*/
 
+/*“商店”等字样*/
+._7AlhCx3XGzBeIrQaCneUD ._19axKcqYRuaJ8vdYKYmtTQ {
+    color: #ffffff ;
+    text-shadow: 0 0 2px #ff8bec, 0 0 6px rgb(255 120 233 / 70%);
+}
+/*hover状态*/
+._7AlhCx3XGzBeIrQaCneUD:hover:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ {
+    color: #ffb3f5;
+    transition: color .15s ease-out, text-shadow .15s ease-out;
+    cursor: pointer;
+}
 /*顶栏“商店”栏选中效果*/
 /*文字*/
 ._7AlhCx3XGzBeIrQaCneUD._1gqEjB5QsKT_NftD1dEsdZ:not(._2cO0HdvLEGAdhosLekWsmo) ._19axKcqYRuaJ8vdYKYmtTQ {
     color: #d51aff;
-    text-shadow: 0px 0px 1px #ff1ac6;
+    text-shadow: 0 0 2px #d51aff3d, 0 0 4px #d51aff82, 0 0 6px rgb(213 26 255 / 75%);
     transition: text-shadow .15s ease-out;
     font-weight: 500;
     cursor: pointer;
