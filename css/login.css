@@ -2,10 +2,18 @@
 
 /*登录界面背景图*/
 .VZ6x_grhNkIYJG__jEEyp.DesktopUI._1NBr0Hdw3P-7Q6P5UXs96Y, .DesktopUI .VZ6x_grhNkIYJG__jEEyp._1NBr0Hdw3P-7Q6P5UXs96Y {
-    background: url(../imgs/login.png);
+    background: url(../imgs/login.png) !important;
     background-position: 0px 0px;
     background-size: 110%;
     animation: _3-0VU5eltBRpJo94v_dUzH 60s linear infinite alternate;
+}
+._3MJTdOkAxu5hiJ565avrpz.DesktopUI._1mpX-Gcul5XjlAxSTB0U9w, .DesktopUI ._3MJTdOkAxu5hiJ565avrpz._1mpX-Gcul5XjlAxSTB0U9w {
+    --infiniteScroll: BackgroundAnimation 60s linear infinite alternate;
+    animation: var(--infiniteScroll);
+    background: url(../imgs/login.png) !important;
+    background-position: center center !important; /* 水平与垂直完全居中 */
+    background-size: cover !important; /* 等比例缩放并完全铺满容器 */
+    background-repeat: no-repeat !important; /* 禁止图片平铺重复 */
 }
 
 /*账户名*/
@@ -40,4 +48,12 @@
     font-size: 28px;
     font-weight: bold;
     padding: 18px 0;
+}
+
+/*“每次启动 Steam 时均询问使用哪个帐户”字样*/
+._3jMlJm4PQCA8SfNlUR99Fo {
+    font-size: 16px;
+    line-height: 20px;
+    color: #ffffff !important;
+    text-shadow: 0 0 3px #f8caff, 0 1px 4px rgb(248 202 255) !important;
 }
