@@ -9,7 +9,7 @@ The theme centers around the VTuber **Tsukushi Aria (月紫アリア)**. Please 
 <img width="1225" height="770" alt="QQ20260728-125018" src="https://github.com/user-attachments/assets/a1be84e5-e125-4ea7-a991-e27e1164f1c8" />
 <img width="2559" height="1599" alt="image" src="https://github.com/user-attachments/assets/64ffba3a-baa4-4a7a-abcf-7c3bb4b1ab00" />
 <img width="2559" height="1599" alt="image" src="https://github.com/user-attachments/assets/9ee24e9d-0c0f-44bb-855e-263d65ef64dd" />
-<img width="2559" height="1599" alt="image" src="https://github.com/user-attachments/assets/865c6a99-529a-4a20-b733-7f7e0cbb3148" />
+<img width="2559" height="1598" alt="image" src="https://github.com/user-attachments/assets/946ca735-7239-4339-ac06-c34c9511f880" />
 <img width="1491" height="1267" alt="image" src="https://github.com/user-attachments/assets/6f006d6c-9c3f-4231-ae56-f29a7295a582" />
 
 

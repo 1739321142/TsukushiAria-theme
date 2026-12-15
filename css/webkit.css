@@ -13,36 +13,51 @@ body {
 
 /*打折原价字样*/
 body.v7 .discount_prices .discount_original_price {
-    color: #ffffff;
+    color: #ffffff !important;
     font-size: 11px;
 }
 /*现价字样*/
 body.v7 .discount_prices > div {
     font-size: 14px;
-    color: #ffffff;
+    color: #ffffff !important;
     padding-left: 0;
-    text-shadow: 0 0px 2px rgb(192 0 255);
+    text-shadow: 0 0px 2px rgb(192 0 255) !important;
 }
 
 /*“热门新品”等字体*/
 .home_tab_button {
     font-size: 20px;
-    color: #ffffff;
+    color: #ffffff !important;
     opacity: .7;
     font-weight: 500;
     background: transparent;
     display: inline-block;
     cursor: pointer;
-    text-shadow: 0 0px 2px rgb(192 0 255);
+    text-shadow: 0 0px 2px rgb(192 0 255) !important;
 }
 /*下方小条*/
 .home_tab_button.active {
     opacity: 1;
-    border-bottom: 3px solid #eca4ff;
+    border-bottom: 3px solid #eca4ff !important;
 }
 
 /*==========================================================================================*/
 /*⬇️商店具体游戏页⬇️*/
+
+/*“发行日期”等字样*/
+.glance_ctn .dev_row .subtitle, .glance_ctn .release_date .subtitle, .glance_ctn .user_reviews .title {
+    color: #ffffff !important;
+}
+/*具体发行日期字体*/
+.glance_ctn .release_date .date, .glance_ctn .responsive_reviewdesc {
+    color: #fbe0ff !important;
+}
+/*“该产品的热门用户自定义标签：”字样*/
+.glance_tags_label {
+    line-height: 19px;
+    font-size: 12px;
+    color: #f9e5ff !important;
+}
 
 /*DLC名字字样*/
 .game_area_dlc_row.even:hover, .game_area_dlc_row.odd:hover {
@@ -50,6 +65,27 @@ body.v7 .discount_prices > div {
     text-decoration: none;
     color: #ffffff !important;
 }
+.game_area_dlc_row {
+    display: block;
+    color: #ffffff !important;
+    font-size: 12px;
+    position: relative;
+    padding: 4px 14px;
+    margin-bottom: 1px;
+}
+.game_area_purchase_game p.package_contents, .game_area_offsite_purchase p.package_contents {
+    color: #ffffff !important;
+}
+/*“捆绑包”字样*/
+.bundle_label {
+    cursor: default;
+    display: inline-block;
+    color: #fdbcff !important;
+    font-size: 18px;
+    font-family: "Motiva Sans", Sans-serif;
+    font-weight: 200;
+}
+
 
 /*简介字体*/
 .game_description_column {
@@ -66,7 +102,24 @@ body.v6 .game_area_description h2.bb_tag {
     color: #aec4ff !important;
     text-transform: none;
     letter-spacing: 0px;
-    text-shadow: 0 0px 2px rgb(255 0 210);
+    text-shadow: 0 0px 2px rgb(255 0 210) !important;
+}
+
+/*“展开阅读”一条*/
+.widestore .game_page_autocollapse_readmore {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+    background: linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, rgb(86 37 96 / 50%) 33%, rgb(81 37 96 / 50%) 66%, rgba(0, 0, 0, 0) 100%) !important;
+    line-height: 26px;
+    cursor: pointer;
+    color: #f4c8ff !important;
+    font-size: 12px;
+    padding-inline-end: 0px;
+    inset-inline-end: unset;
+    bottom: unset;
+    height: unset;
 }
 
 /*“最低配置”等字体*/
@@ -95,6 +148,16 @@ body.v6 .game_area_description h2.bb_tag {
     z-index: 5;
 }
 
+/*“查看全部”字样*/
+.game_description_column .block .block_header .right a {
+    float: inline-end;
+    background-color: rgba(103, 193, 245, 0.2);
+    border-radius: 1px;
+    color: #ffffff;
+    font-size: 11px;
+    padding: 2px 4px;
+}
+
 /*“褒贬不一”字样*/
 .ar-Pie428S4-.SWoSOCO6XrI- {
     color: #ffe000 !important;
@@ -113,6 +176,16 @@ body.v6 .game_area_description h2.bb_tag {
     font-size: 13px;
     display: flex;
     box-shadow: 0 0 12px #00000040;
+}
+
+/*评测游戏时间字样*/
+.PaJFVCJu0g0- .zrWiY5l1Qvs- {
+    color: #f0dbff !important;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 11px;
+    font-weight: 300;
+    overflow: hidden;
 }
 
 /*“总体评测”字样*/
@@ -185,6 +258,26 @@ body.v6 .game_area_description h2.bb_tag {
     position: relative;
     overflow: hidden;
 }
+/*点赞评测图标*/
+button.DialogButton:hover, button.DialogButton.gpfocus {
+    color: #fff !important;
+    background: #b898c552 !important;
+}
+.u42TE7-obXg- .kJdKC3epVXw- {
+    color: #ffffffab !important;
+    background-color: #00000042 !important;
+    border-radius: 2px;
+    flex-direction: row;
+    flex-grow: 0;
+    align-items: center;
+    width: auto;
+    height: 20px;
+    padding: 2px 4px;
+    font-size: 12px;
+    line-height: 20px;
+    display: flex;
+    text-shadow: 0 0px 2px rgb(239 153 255) !important;
+}
 
 
 /*==========================================================================================*/
@@ -199,34 +292,34 @@ body.v6 .game_area_description h2.bb_tag {
 
 /*右侧“Tags”字体*/
 .workshopTagsTitle {
-    color: #ff00fa;
-    text-shadow: 0 0px 4px rgb(255, 255, 255);
+    color: #ff00fa !important;
+    text-shadow: 0 0px 4px rgb(255, 255, 255) !important;
 }
 
 /*右侧改动说明字体*/
 .detailsStatNumChangeNotes {
     padding-top: 5px;
     font-size: 13px;
-    color: #ff00fa;
-    text-shadow: 0 0px 2px rgb(255, 255, 255);
+    color: #ff00fa !important;
+    text-shadow: 0 0px 2px rgb(255, 255, 255) !important;
 }
 
 /*“文件大小”、“发布于”字体*/
 .detailsStatLeft {
     padding-top: 4px;
-    color: #ff00fa;
-    text-shadow: 0 0px 2px rgb(255, 255, 255);
+    color: #ff00fa !important;
+    text-shadow: 0 0px 2px rgb(255, 255, 255) !important;
 }
 
 /*文件大小，发布时间字体*/
 .detailsStatRight {
-    color: #ffffff;
+    color: #ffffff !important;
     padding-top: 4px;
 }
 
 /*“订阅即可下载”字体*/
 .game_area_purchase_game > h1 span {
-    color: #ffffff;
+    color: #ffffff !important;
     font-size: 13px;
     font-family: "Motiva Sans", Sans-serif;
     font-weight: 300;
@@ -234,12 +327,12 @@ body.v6 .game_area_description h2.bb_tag {
 
 /*创作者离线名字字体*/
 .persona, a.persona, .persona a, .friend_status_offline, .friend_status_offline div, .friend_status_offline a {
-    color: #ffffff;
+    color: #ffffff !important;
 }
 
 /*“查看所有由。。。和其他人创建的 。。。个合集（也许有些被隐藏了）”字体*/
 #mainContents {
-    color: #ffffff;
+    color: #ffffff !important;
     background-repeat: no-repeat;
     max-width: 950px;
     margin: 0;
@@ -256,11 +349,11 @@ body.v6 .game_area_description h2.bb_tag {
 数字字体*/
 .stats_table tr > td:first-child {
     width: 50px;
-    color: #ffaffe;
+    color: #ffaffe !important;
     padding-right: 10px;
     vertical-align: top;
     text-align: right;
-    text-shadow: 0 0px 4px rgb(0 0 0);
+    text-shadow: 0 0px 4px rgb(0 0 0) !important;
 }
 
 /*“不重复访客数
@@ -268,7 +361,7 @@ body.v6 .game_area_description h2.bb_tag {
 当前收藏人数”字体*/
 .stats_table {
     border: none;
-    color: #ffffff;
+    color: #ffffff !important;
 }
 
 /*描述字样*/
@@ -279,13 +372,13 @@ body.v6 .game_area_description h2.bb_tag {
     line-height: 20px;
     padding-bottom: 16px;
     padding-right: 8px;
-    color: #ffffff;
+    color: #ffffff !important;
 }
 /*“描述”字体*/
 .workshopItemDescriptionTitle {
     font-size: 11px;
     text-transform: uppercase;
-    color: #ffffff;
+    color: #ffffff !important;
     margin: 3px 0 16px 0;
 }
 
@@ -293,14 +386,14 @@ body.v6 .game_area_description h2.bb_tag {
 .parentCollectionsTitle {
     font-size: 11px;
     text-transform: uppercase;
-    color: #ffffff;
+    color: #ffffff !important;
     margin: 3px 0 10px 0;
 }
 
 /*底下评论时间字样*/
 .commentthread_comment_timestamp {
-    color: rgb(240 198 255 / 80%);
-    text-shadow: 0 0px 3px rgb(0 0 0);
+    color: rgb(240 198 255 / 80%) !important;
+    text-shadow: 0 0px 3px rgb(0 0 0) !important;
 }
 
 /*==========================================================================================*/
@@ -309,8 +402,8 @@ body.v6 .game_area_description h2.bb_tag {
 /*创意工坊最新消息时间字样*/
 .byline {
     font-size: 14px;
-    color: rgb(240 198 255 / 80%);
-    text-shadow: 0 0px 3px rgb(0 0 0);
+    color: rgb(240 198 255 / 80%) !important;
+    text-shadow: 0 0px 3px rgb(0 0 0) !important;
 }
 
 /*文章字体*/
@@ -318,12 +411,12 @@ body.v6 .game_area_description h2.bb_tag {
     margin-top: 6px;
     font-size: 14px;
     line-height: 19px;
-    color: #ffffff;
+    color: #ffffff !important;
 }
 /*顶部小标题*/
 .subtitle {
     font-size: 14px;
-    color: #ffffff;
+    color: #ffffff !important;
     line-height: 20px;
     margin-bottom: 20px;
 }
@@ -331,12 +424,12 @@ body.v6 .game_area_description h2.bb_tag {
 /*标题字体*/
 .detailBox .headline, .detailBox .headline a {
     font-size: 24px;
-    color: #de92ff;
+    color: #de92ff !important;
     font-family: "Motiva Sans Light", Arial, Helvetica, sans-serif;
     margin-top: 10px;
     line-height: 22px;
     font-weight: normal;
-    text-shadow: 0 0px 3px rgb(0 0 0);
+    text-shadow: 0 0px 3px rgb(0 0 0) !important;
 }
 
 /*==========================================================================================*/
@@ -344,16 +437,16 @@ body.v6 .game_area_description h2.bb_tag {
 
 /*讨论区公告字样*/
 .steam_discussions_intro {
-    color: #f6cbff;
+    color: #f6cbff !important;
 }
 .steam_discussions_intro b {
-    color: #eb00ff;
+    color: #eb00ff !important;
     font-weight: 700;
 }
 
 /*“欢迎来到 Steam 讨论区”字体*/
 .grouppage_content_area h2, a.large_title, h2.large_title {
-    color: #ffffff;
+    color: #ffffff !important;
     font-size: 1.7em;
     font-weight: normal;
     margin: 0;
@@ -368,9 +461,9 @@ body.v6 .game_area_description h2.bb_tag {
     padding: 0;
     text-decoration: none;
     border: none;
-    background: #417B9C;
-    background: -webkit-linear-gradient(top, #5AA9D6 5%, #417B9C 95%);
-    background: linear-gradient(to bottom, #dd71ffcf 5%, #e698ecdb 95%);
+    background: #417B9C !important;
+    background: -webkit-linear-gradient(top, #5AA9D6 5%, #417B9C 95%) !important;
+    background: linear-gradient(to bottom, #dd71ffcf 5%, #e698ecdb 95%) !important;
 }
 /*下方小条*/
 .discussions_header {
@@ -378,9 +471,9 @@ body.v6 .game_area_description h2.bb_tag {
 }
 /*标签未选中背景*/
 .group_tab {
-    background-color: rgb(0 0 0 / 50%);
+    background-color: rgb(0 0 0 / 50%) !important;
     border-radius: 2px 2px 0 0;
-    color: #dadada;
+    color: #dadada !important;
     display: inline-block;
     height: 29px;
     line-height: 29px;
@@ -388,54 +481,54 @@ body.v6 .game_area_description h2.bb_tag {
 }
 /*标签hover样式*/
 a.group_tab:hover {
-    background-color: rgb(173 102 244 / 80%);
-    color: #ffffff;
+    background-color: rgb(173 102 244 / 80%) !important;
+    color: #ffffff !important;
 }
 
 /*游戏名字样*/
 .recent_game_discussion_name {
-    color: #edc3ff;
+    color: #edc3ff !important;
     font-size: 14px;
     font-weight: bold;
-    text-shadow: 0 0px 3px rgb(0 0 0);
+    text-shadow: 0 0px 3px rgb(0 0 0) !important;
 }
 /*“。。个讨论串”字体*/
 .recent_game_discussion_count {
-    color: #efccff;
-    text-shadow: 0 0px 3px rgb(0 0 0);
+    color: #efccff !important;
+    text-shadow: 0 0px 3px rgb(0 0 0) !important;
 }
 
 /*“更多游戏论坛”字体*/
 .discussions_view_more_link a {
-    color: #ffffff;
+    color: #ffffff !important;
     font-size: 11px;
 }
 
 /*“论坛”等字体*/
 .discussions_forumlist_header {
     font-size: 11px;
-    color: #ffffff;
+    color: #ffffff !important;
     margin-bottom: 8px;
 }
 
 /*“。。分钟前”等字体*/
 .discussions_forum_row.unread .discussions_forumlist_topiccount, .discussions_forum_row.unread .discussions_forumlist_lastpost {
-    color: #ffc4fa;
-    text-shadow: 0 0px 3px rgb(0 0 0);
+    color: #ffc4fa !important;
+    text-shadow: 0 0px 3px rgb(0 0 0) !important;
 }
 
 /*论坛列表中名字字样*/
 .discussions_forumlist_forumname {
-    color: #feb4ff;
-    text-shadow: 0 0px 3px rgb(0 0 0);
+    color: #feb4ff !important;
+    text-shadow: 0 0px 3px rgb(0 0 0) !important;
 }
 
 /*游戏论坛⬇️*/
 /*浏览依据*/
 body {
-    background: #1b2838;
+    background: #1b2838 !important;
     text-align: left;
-    color: #f0c4ff;
+    color: #f0c4ff !important;
     font-size: 14px;
     margin: 0;
     padding: 0;
@@ -445,14 +538,14 @@ body {
 .forum_topic {
     position: relative;
     height: 48px;
-    background-color: rgb(178 126 181 / 39%);
+    background-color: rgb(178 126 181 / 39%) !important;
     margin-bottom: 2px;
     padding-inline: 5px 15px;
 }
 
 /*帖主名字*/
 .forum_topic_op {
-    color: #eaa6ff;
+    color: #eaa6ff !important;
     font-size: 11px;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -465,12 +558,12 @@ body {
     font-size: 11px;
     float: right;
     padding-right: 28px;
-    color: #ffffff;
+    color: #ffffff !important;
 }
 
 /*游戏名hover*/
 a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.underlinedLink:hover, span.underlinedLink:hover {
-    color: #f800ff;
+    color: #f800ff !important;
     text-decoration: none;
     cursor: pointer;
 }
@@ -480,7 +573,7 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 
 /*搜索框背景*/
 .DFhzzTUhoEs- .QoJP0e0vzFA- {
-    color: #fff;
+    color: #fff !important;
     background: #0000004f;
     border: 2px solid #0000001a;
     border-radius: 3px;
@@ -491,7 +584,7 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 /*“选项”框背景*/
 .PzuczM6OUSY- {
     cursor: pointer;
-    color: #fff;
+    color: #fff !important;
     white-space: nowrap;
     background: #00000063;
     border: 0;
@@ -508,11 +601,11 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 /*游戏列表别未经背景*/
 .PE-3oq-yIvg- {
     box-sizing: border-box;
-    color: #ffffff;
+    color: #ffffff !important;
     height: var(--item-height);
     margin-bottom: var(--item-gap);
     background: linear-gradient(340deg, #cf68e68c 10%, #546e8400 50%, #d3a9dd87 80%, #c8a3e770 95%);
-    border: 1px solid #ffffff05;
+    border: 1px solid #ffffff05 !important;
     grid-template:
         "dragger capsule title remove" 30px
         "dragger capsule mid mid" 32px
@@ -530,7 +623,7 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 
 /*游戏名字样*/
 .PE-3oq-yIvg- .I8vuMMV-osE- {
-    color: #fff;
+    color: #fff !important;
     white-space: nowrap;
     text-overflow: ellipsis;
     min-width: 0;
@@ -539,12 +632,12 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
     line-height: 1.3;
     text-decoration: none;
     overflow: hidden;
-    text-shadow: 0 0px 4px rgb(0 0 0);
+    text-shadow: 0 0px 4px rgb(0 0 0) !important;
 }
 
 /*“我的类别”字体*/
 .JmLh4Njn6Xg- {
-    color: #ffffff;
+    color: #ffffff !important;
     text-transform: uppercase;
     white-space: nowrap;
     flex-shrink: 0;
@@ -555,7 +648,7 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 
 /*+框*/
 .EEBSJHM2XHw- {
-    background: #9500ff52;
+    background: #9500ff52 !important;
     align-items: center;
     height: 24px;
     margin-inline-start: 2px;
@@ -563,10 +656,10 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 }
 .Vy3rNuKLunU- {
     cursor: pointer;
-    color: #ffffff;
+    color: #ffffff !important;
     white-space: nowrap;
     background: 0 0;
-    border: 1px solid #485d77;
+    border: 1px solid #485d77 !important;
     border-radius: 2px;
     flex-shrink: 0;
     align-items: center;
@@ -580,9 +673,9 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 }
 /*用户标签框*/
 .U3ndjc3qoW8- {
-    color: #ffffff;
+    color: #ffffff !important;
     cursor: pointer;
-    background: #9500ff52;
+    background: #9500ff52 !important;
     border: none;
     border-radius: 2px;
     padding: 4px 6px;
@@ -592,8 +685,8 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 
 /*‘特别好评’等字样*/
 ._0uIJq8Pia8Q-.ojEsJSejN5U- {
-    color: #ad00b7;
-    text-shadow: 0 0px 3px rgb(255 255 255);
+    color: #ad00b7 !important;
+    text-shadow: 0 0px 3px rgb(255 255 255) !important;
     font-weight: bold;
 }
 
@@ -602,13 +695,13 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 
 /*右侧选中选项背景*/
 .two_column .nav_item.active {
-    background: linear-gradient(to right, #793698, transparent);
+    background: linear-gradient(to right, #793698, transparent) !important;
     position: relative;
 }
 /*hover效果*/
 .two_column .nav_item:hover {
     position: relative;
-    background: linear-gradient(to right, #793698, transparent);
+    background: linear-gradient(to right, #793698, transparent) !important;
 }
 /*竖条*/
 .two_column .nav_item:hover {
@@ -619,14 +712,14 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
         height: 100%;
         left: 0px;
         top: 0px;
-        background: rgb(232, 26, 255);
+        background: rgb(232, 26, 255) !important;
     }
 }
 .two_column .nav_item.active {
     &::after {
         content: '';
         position: absolute;
-        background: #c400ff;
+        background: #c400ff !important;
         width: 2px;
         height: 100%;
         left: 0;
@@ -640,13 +733,13 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
     position: relative;
 }
 .qUpbU-KUpOY-.XzRPQlqCATI- {
-    background: linear-gradient(90deg, #793698, #0000);
+    background: linear-gradient(90deg, #793698, #0000) !important;
     position: relative;
 }
 /*竖条*/
 .qUpbU-KUpOY-:hover:after {
     content: "";
-    background: rgb(232, 26, 255);
+    background: rgb(232, 26, 255) !important;
     width: 2px;
     height: 100%;
     position: absolute;
@@ -655,7 +748,7 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 }
 .qUpbU-KUpOY-.XzRPQlqCATI-:after {
     content: "";
-    background: rgb(232, 26, 255);
+    background: rgb(232, 26, 255) !important;
     width: 2px;
     height: 100%;
     position: absolute;
@@ -665,12 +758,12 @@ a.whiteLink:hover, .whiteLink:hover, a.linkStandard:hover, a.linkTitle:hover, a.
 /*选中字体*/
 a:hover {
     color: rgb(255, 255, 255) !important;
-    text-shadow: 0 0px 3px rgb(159 0 255);
+    text-shadow: 0 0px 3px rgb(159 0 255) !important;
 }
 /*未选中字体*/
 .qUpbU-KUpOY- {
     color: #fff;
-    text-shadow: 0 0px 3px rgb(159 0 255);
+    text-shadow: 0 0px 3px rgb(159 0 255) !important;
     padding: 15px;
     font-size: 14px;
     text-decoration: none;
@@ -682,21 +775,21 @@ a:hover {
     width: 50%;
     padding: 1em;
     float: left;
-    color: #ffccf9;
-    text-shadow: 0 0px 3px rgb(159 0 255);
+    color: #ffccf9 !important;
+    text-shadow: 0 0px 3px rgb(159 0 255) !important;
     box-sizing: border-box;
 }
 /*“ - 了解更多关于永久删除帐户及其相关资料的信息”字体*/
 .account_setting_sub_block_long {
     padding: 1em;
-    color: #ffffff;
+    color: #ffffff !important;
     box-sizing: border-box;
 }
 
 /*商店偏好页字样*/
 .account_setting_parenthetical {
-    color: #ffffff;
-    text-shadow: 0 0px 3px rgb(159 0 255);
+    color: #ffffff !important;
+    text-shadow: 0 0px 3px rgb(159 0 255) !important;
     display: block;
     margin-left: 21px;
     margin-top: 6px;
@@ -708,8 +801,8 @@ body.v6 {
     position: relative;
     min-height: 100%;
     font-family: Arial, Helvetica, sans-serif;
-    color: #ffffff;
-    text-shadow: 0 0px 3px rgb(159 0 255);
+    color: #ffffff !important;
+    text-shadow: 0 0px 3px rgb(159 0 255) !important;
     font-size: 12px;
 }
 
@@ -756,8 +849,8 @@ body.v6 {
     box-sizing: content-box;
     text-align: inherit;
     cursor: pointer;
-    color: #b300ff;
-    text-shadow: 0 0px 3px rgb(255 255 255);
+    color: #b300ff !important;
+    text-shadow: 0 0px 3px rgb(255 255 255) !important;
     padding: 0 30px 0 8px;
     font-size: 13px;
     line-height: 21px;
@@ -771,7 +864,7 @@ body.v6 {
 }
 /*hover按钮*/
 .dselect_container button.trigger:hover {
-    background: linear-gradient(-60deg, #73419b 5%, #c767f5 95%);
+    background: linear-gradient(-60deg, #73419b 5%, #c767f5 95%) !important;
 }
 
 /*“当前钱包余额”字体*/
@@ -780,7 +873,7 @@ body.v6 {
     height: 22px;
     line-height: 22px;
     margin-bottom: 7px;
-    color: #ffffff;
+    color: #ffffff !important;
 }
 /*查看账户明细等字样*/
 .block a.linkbar {
@@ -789,7 +882,7 @@ body.v6 {
     padding-left: 8px;
     line-height: 17px;
     background: rgba(103, 193, 245, 0.1);
-    color: #ffffff;
+    color: #ffffff !important;
     border-radius: 1px;
     display: block;
     margin: 8px 0;
