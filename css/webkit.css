@@ -104,6 +104,12 @@ body.v6 .game_area_description h2.bb_tag {
     letter-spacing: 0px;
     text-shadow: 0 0px 2px rgb(255 0 210) !important;
 }
+/*重点字2*/
+.game_area_description ul {
+    color: #aff7ffd6 !important;
+    margin-inline-start: 16px;
+    list-style-type: square;
+}
 
 /*“展开阅读”一条*/
 .widestore .game_page_autocollapse_readmore {
@@ -131,6 +137,23 @@ body.v6 .game_area_description h2.bb_tag {
     display: inline-block;
     margin-inline-end: 4px;
     text-shadow: 0 0px 4px rgb(255 255 255);
+}
+/*“macOS”等字样*/
+.sysreq_tab, .discselect_tab {
+    padding-inline: 10px;
+    line-height: 20px;
+    margin-inline-end: 10px;
+    color: #79a2ae !important;
+    float: inline-start;
+    cursor: pointer;
+}
+
+/*公司名字*/
+#game_area_legal {
+    color: #f8e5ff !important;
+    font-size: 11px;
+    margin-bottom: 10px;
+    margin-top: 20px;
 }
 
 /*“完成您的合集”字体*/

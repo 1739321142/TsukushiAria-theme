@@ -1,19 +1,19 @@
 /*登录界面*/
 
-/*登录界面背景图*/
-.VZ6x_grhNkIYJG__jEEyp.DesktopUI._1NBr0Hdw3P-7Q6P5UXs96Y, .DesktopUI .VZ6x_grhNkIYJG__jEEyp._1NBr0Hdw3P-7Q6P5UXs96Y {
-    background: url(../imgs/login.png) !important;
-    background-position: 0px 0px;
-    background-size: 110%;
-    animation: _3-0VU5eltBRpJo94v_dUzH 60s linear infinite alternate;
-}
-._3MJTdOkAxu5hiJ565avrpz.DesktopUI._1mpX-Gcul5XjlAxSTB0U9w, .DesktopUI ._3MJTdOkAxu5hiJ565avrpz._1mpX-Gcul5XjlAxSTB0U9w {
-    --infiniteScroll: BackgroundAnimation 60s linear infinite alternate;
-    animation: var(--infiniteScroll);
-    background: url(../imgs/login.png) !important;
-    background-position: center center !important; /* 水平与垂直完全居中 */
-    background-size: cover !important; /* 等比例缩放并完全铺满容器 */
-    background-repeat: no-repeat !important; /* 禁止图片平铺重复 */
+/*登录界面背景图
+  保留登录页的两种背景容器，避免只覆盖某一种登录布局。
+  使用 background-image 单独覆盖图片，防止 Steam 的 background 简写规则重置图片。
+  URL 相对本 CSS 文件，图片位于主题根目录 imgs/login.png。*/
+.nDeyaiwwOlE-,
+.VZ6x_grhNkIYJG__jEEyp.DesktopUI._1NBr0Hdw3P-7Q6P5UXs96Y,
+.DesktopUI .VZ6x_grhNkIYJG__jEEyp._1NBr0Hdw3P-7Q6P5UXs96Y,
+._2kR6F-RzxEw-.DesktopUI,
+.KUQRRDck5ss-.DesktopUI,
+.DesktopUI .KUQRRDck5ss- {
+    background-image: url("../imgs/login.png") !important;
+    background-position: center center !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
 }
 
 /*账户名*/

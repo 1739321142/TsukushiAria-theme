@@ -51,24 +51,36 @@
 	background: transparent !important;
 }/*库、下载页背景*/
 
-._3x1HklzyDs4TEjACrRO2tB {
-    background: url(../imgs/listBG.png) no-repeat;
-    background-size: cover;
-    background-position: center;
-}/*库游戏列表背景*/
-
-._2gSXCB6PbOlMxslr8hm6dm{
+/*库右侧背景*/ 
+._4jbG0oe2QO4- {
     background: url(../imgs/libraryBG.png) no-repeat;
     background-size: cover;
     background-position: center;
-}/*库右侧背景*/ 
+}
 
+/*具体游戏页面背景*/
+.shMQ9aPAAXY- {
+    background-color: #24282f00;/*透明*/
+    height: 100%;
+    position: relative;
+    overflow: hidden scroll;
+}
+.xJCu416q0eo-.shMQ9aPAAXY- {
+    background-image: radial-gradient(100% 100% at 45% 35%, #2c323d00 0%, #15161600 100%);
+}
+
+/*“收藏”页背景*/
+.v-FPNUwrkrc- {
+    box-sizing: border-box;
+    background: radial-gradient(100% 100% at 33% 45%, #313d5300 0%, #10131400 100%);/*透明*/
+}
+/*“下载”、“收藏”页共用背景*/
 ._2Dd4T78PcCTUVgOtDGFY5j, ._2g5K_hJWc7jVo81zuejhk2 {
     background: url(../imgs/downloadBG.png) no-repeat;
     background-size: cover;
     background-position: center;
     position: relative;
-}/*“下载”、“收藏”页共用背景*/
+}
 
 ._17uEBe5Ri8TMsnfELvs8-N {
 	background: transparent !important;
@@ -137,34 +149,85 @@
     animation: _2wrHkBHr-Qiwn2S5A_vFDw .1s;
 }
 
+
+/*==================================================================================*/ 
+/*⬇️右侧游戏列表⬇️*/ 
+
+/*库游戏列表背景*/
+._3x1HklzyDs4TEjACrRO2tB {
+    background: url(../imgs/listBG.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/*未下载游戏字体*/ 
 ._2-O4ZG0KrnSrzISHBKctFQ._5YTBr7WwIfzVU_3nUtAph {
     color: #8a748a;
     font-family: "wuxin";
-}/*未下载游戏字体*/ 
+}
 
+/*已下载游戏字体*/ 
 ._2-O4ZG0KrnSrzISHBKctFQ._2ws8DONH9fxQjPXEmRpujE {
     color: #e70be3;
     font-family: "wuxin";
-}/*已下载游戏字体*/ 
+}
 
 
 
 /*==================================================================================*/ 
 /*⬇️主页游戏页⬇️*/ 
 
-/*右侧“新情报速递”下方标题*/ 
-._1Gu1U2_kcg3AWLrXQgX5S6 div.DVBcpUzJ0x6kaRMfug0OJ {
-    font-size: 15px;
-    font-weight: 300;
-    line-height: 18px;
-    color: rgb(215, 26, 219);
-    max-height: 40px;
-    text-overflow: ellipsis;
-    overflow: hidden;
-    display: -webkit-box;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
+/*“新情报速递”字样*/
+.eKkZxjHwX84- {
+    color: #ffffff;
+    text-shadow: 
+        0 0 1px #ff77e9,
+        0 0 4px #ff2ae0,
+        0 0 10px rgba(235, 0, 255, 0.6) !important;
 }
+/*“昨天”等字样*/
+.mddqIlScOcI- {
+    color: #ffffff !important;
+    text-shadow: 0 0 3px #ec6dff, 0 1px 4px rgb(221 0 255 / 80%) !important;
+}
+/*右侧“新情报速递”下方标题*/ 
+.uSTq2c5RP68- div.g94c1CBeTlQ- {
+    color: #fff0f8 !important;                     /* 柔和粉白字芯 */
+    text-shadow: 
+        0 0 2px #ff3ea5,                           /* 内层：紧贴玫粉描边 */
+        0 0 6px rgba(255, 62, 165, 0.8),           /* 中层：通透粉色光晕 */
+        0 1px 4px rgba(45, 0, 50, 0.75) !important;/* 底层：极淡暗紫投影，保证亮背景清晰 */
+}
+/*游戏标签*/
+.MT95s3XfSEU- .l-LiNZMxAiU- {
+    color: #0075ff !important;
+}
+.MT95s3XfSEU- {
+    background-color: #f878ff38 !important;
+}
+
+/*“添加新陈列架”字样*/
+.E7wIk29vQGI- {
+    color: #ffffff !important;
+    text-shadow: 0 0 3px #ec6dff, 0 1px 4px rgb(221 0 255 / 80%) !important;
+}
+
+/*“最近”游戏字样*/
+.HgAA6kqj8wo- ._DialogInputContainer {
+    color: #fff !important;
+    text-shadow: 0 0 1px #ff77e9, 0 0 4px #ff5fe8c2, 0 0 10px !important;
+}
+/*"昨天"等字样*/
+.Ga0gQQGsqjc- ._8uPv4QfHqkk- {
+    color: #ffffff !important;
+    text-shadow: 0 0 3px #ec6dff, 0 1px 4px rgb(221 0 255 / 80%) !important;
+}
+
+/*所有游戏数量字体*/
+.HgAA6kqj8wo- .eTbKA3iv-Tg- {
+    color: #fff;
+}
+
 
 /*==================================================================================*/ 
 /*⬇️具体游戏页⬇️*/ 
@@ -180,14 +243,16 @@
     color: #afff4b !important;
 }
 
-/*“。。。位好友正在玩”等字样*/
-element.style {
+/*“玩过的好友”字样*/
+.dAbleiHmMlo- {
+    color: #ffffffd9 !important;
+    text-shadow: 0 0 2px #ff99cc, 0 0 5px rgba(255, 153, 204, 0.6) !important;
 }
-._39bm0CkBxBjJsnPpAzoZlv .nTb1NqsRSnwl0UTOYn_JA {
-    color: #ce04c4;
-    font-size: 13px;
-    padding-bottom: 2px;
-    text-shadow: 0px 0px 4px rgb(255, 255, 255);
+
+/*“。。。位好友正在玩”等字样*/
+.oqE06HzhifA- .Xhjwo1mbHNs- {
+    color: #ffffffc4;
+    text-shadow: 0 0 2px #ff99cc, 0 0 5px rgba(255, 153, 204, 0.6) !important;
 }
 
 /*“玩过好友”下方离线好友名*/
@@ -197,9 +262,9 @@ element.style {
 }
 
 /*在线好友名*/
-.online .nOdcT-MoOaXGePXLyPe0H {
-    color: #00a4ff;
-    text-shadow: 0 0px 2px rgb(255, 255, 255);
+.online .DiM-YEuAiRQ- {
+    color: #00a4ff !important;
+    text-shadow: 0 0 2px #ff99cca8, 0 0 5px rgb(255 0 128 / 70%) !important;
 }
 
 /*“动态”等字样*/
@@ -216,8 +281,13 @@ element.style {
 
 /*“今天”等日期字样*/
 .S2Fu9HxHCA5MaCLGrN2ib ._19LfMT7PFWg2xHOqNjR99q {
-    color: #c400d6;
-    text-shadow: 0 0px 4px rgb(255, 255, 255);
+    color: #ffffffd9 !important;
+    text-shadow: 0 0 2px #ff99cc, 0 0 5px rgba(255, 153, 204, 0.6) !important;
+}
+
+/*额外内容中字体*/
+.TGt-Ppi3xcc- ._6To7MqHVMN0- {
+    color: #ffffff;
 }
 
 /*"完后总结"字体*/
@@ -243,7 +313,10 @@ element.style {
     color: #aea6a6;
     font-size: 13px;
 }
-
+/*“锁定的成就”字样*/
+.H8XUB95CsZU- .mMpcOlH36Rc- {
+    color: #ffffff;
+}
 
 /*==================================================================================*/ 
 /*⬇️下载页⬇️*/ 

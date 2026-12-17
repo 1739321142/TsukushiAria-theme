@@ -45,8 +45,9 @@
             "TargetCss": "./css/supernavs.css"
         },
         {
-            "MatchRegexString": ".*(Sign in|Login|登录|登入|サインイン|ログイン).*",
-            "TargetCss": "./css/login.css"
+            "MatchRegexString": ".*(Sign in|Login|登录|登入|サインイン|ログイン).*", 
+            "TargetCss": "./css/login.css",
+            "TargetJs": "./js/login.js"
         }
     ],    
     "UseDefaultPatches": true
